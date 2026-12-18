@@ -1,20 +1,63 @@
-# CandySuite 1.0
+# CandySuite
 
-CandySuite verwaltet deine Windows-Apps und die gemeinsame Offline-Lizenz. Du kannst jede App einzeln installieren. Die Suite selbst läuft nur, wenn du sie öffnest.
+**English** · [Deutsch](README.de.md)   |   Windows x64   |   By CandyManHype
 
-| Windows x64 | Wofür | Veröffentlichungen |
+## Which part of your PC do you want to work on?
+
+Check what happens when a game stutters, set up a fresh Windows install or plan your next pit stop. CandySuite brings three independent Windows apps together. Install only the ones you want, then close the suite and keep playing.
+
+**[Download CandySuite for Windows](https://github.com/CandyManHype/CandySuite/releases/latest/download/CandySuite-Setup.exe)**  ·  [Latest release](https://github.com/CandyManHype/CandySuite/releases/latest)  ·  **[Give feedback](https://github.com/CandyManHype/CandySuite/issues/new?title=%5BCandySuite%5D%20)**
+
+![CandySuite showing the installed apps, their versions and individual update buttons](docs/meine-apps.png)
+
+## Choose your starting point
+
+| I want to… | Explore | Install directly |
 | --- | --- | --- |
-| CandySuite | Übersicht, Installation, Updates und Lizenz | [Suite](https://github.com/CandyManHype/CandySuite/releases) |
-| CandyTool | Leistungsanzeige, Sensoren und Lüftersteuerung | [Tool](https://github.com/CandyManHype/CandyTool/releases) |
-| CandyTweak | Windows anpassen und Änderungen zurücknehmen | [Tweak](https://github.com/CandyManHype/CandyTweaks/releases) |
-| CandyRacing | Sim-Racing-Overlays für iRacing und Le Mans Ultimate | [Racing](https://github.com/CandyManHype/CandyRacing/releases) |
+| See what my PC is doing in a game | [CandyTool](https://github.com/CandyManHype/CandyTool) | [Performance overlay](https://github.com/CandyManHype/CandyTool/releases/latest/download/CandyTool-Setup.exe) |
+| Make Windows feel like my own | [CandyTweak](https://github.com/CandyManHype/CandyTweaks) | [Windows customization](https://github.com/CandyManHype/CandyTweaks/releases/latest/download/CandyTweaks-Setup.exe) |
+| See traffic, pace and fuel while racing | [CandyRacing](https://github.com/CandyManHype/CandyRacing) | [Sim racing overlays](https://github.com/CandyManHype/CandyRacing/releases/latest/download/CandyRacing-Setup.exe) |
 
-Wenn eine Liste leer ist, steht noch kein öffentlicher Download bereit.
+### CandyTool for your next gaming session
 
-## [Feedback geben](https://github.com/CandyManHype/CandySuite/issues/new)
+Your FPS counter looks fine, yet a corner feels rough every time you turn. Put frame times, 1% lows, GPU load and temperatures on the same overlay. Repeat the scene and compare runs. Save a layout, FPS limit and fan profile for that game. Go further with upscaler management, GPU tuning and RGB on supported devices.
 
-Nenne App, Version und dein Ziel. Bei Fehlern helfen Schritte zum Nachstellen, das erwartete Ergebnis und das tatsächliche Verhalten. [Bisherige Meldungen durchsuchen](https://github.com/CandyManHype/CandySuite/issues).
+### CandyTweak for a new or familiar PC
 
-Die Meldung ist öffentlich und wird mit KI ausgewertet. Antworten stehen direkt im Issue. Eine Einschätzung ist keine Zusage für eine Veröffentlichung. Bitte keine Schlüssel, PC-Kennungen, persönlichen Daten, privaten Logs oder Sicherheitslücken öffentlich einstellen.
+Start with privacy, gaming or your own profile. Review the proposed changes, then apply what fits your setup. Manage startup apps, background services, software and temporary files. Save a baseline with CandyGuard or prepare a custom Windows 11 installation image. [Browse all 98 tweaks](https://github.com/CandyManHype/CandyTweaks#catalogue).
 
-**English** · Please include the app name, version and expected behaviour. Issues and replies are public and use AI-assisted triage. Leave out personal data, keys, device IDs and sensitive reports.
+### CandyRacing for iRacing and Le Mans Ultimate
+
+Build a layout before you join a session. Use Delta and Inputs to practise a braking point. Switch to Relative, Standings and Fuel for a multiclass race. Watch changing weather and estimate how much fuel you need if the leader adds another lap.
+
+## How the suite works
+
+1. Open **My apps**. Each card shows whether its app is installed and which version you have.
+2. Choose **Install**, then confirm the download. Next time, use **Open** or **Update** on that card. The update button under the logo checks CandySuite itself.
+3. Close CandySuite. Running apps stay open. CandySuite adds no always-on service.
+
+**Only using CandyTool?** Launch it directly. CandyTweak and CandyRacing can stay uninstalled. CandyTool can keep monitoring hardware with its overlay hidden. Optional functions such as fan control or the CandyTweak watcher have their own background activity.
+
+**Already using an app?** Keep your individual key. You can add the other apps later. Downloads and updates come from GitHub. Activation works offline once you have the appropriate key.
+
+## Installation and licensing
+
+Run **CandySuite-Setup.exe** and open CandySuite from the Windows Start menu. Choose the apps you want to install. English is the default. You can switch to German in **Settings**.
+
+- **Individual key** – Activate it in the app it belongs to. Existing individual keys still work.
+- **Suite key** – Open **Manage licence** in CandySuite, enter your `CSU-` key and choose **Activate offline**. Restart any open apps. One key covers all three apps on this PC under the same Windows account.
+- **Need a key?** Use the request option in the app’s activation window. Share your PC ID privately. Downloading the installer again on the same PC does not require another key.
+
+Choose **Check for updates** below the logo to check GitHub. The app verifies the signature on the release information and checks the downloaded file against its checksum.
+
+## What would you change?
+
+**[Give feedback](https://github.com/CandyManHype/CandySuite/issues/new?title=%5BCandySuite%5D%20)** · [Browse existing reports](https://github.com/CandyManHype/CandySuite/issues)
+
+Which app were you installing or updating, and at which step did you get stuck? If you have an idea, describe what you want to do in fewer steps. Please include the app version.
+
+**Give feedback** at the bottom left opens a draft on GitHub. Opening the draft sends its text to GitHub and may save it in browser history. Review it before posting with your GitHub account. Issues are public, reviewed with AI assistance and answered in the same thread. Leave out keys, PC IDs, personal details, private logs and security vulnerabilities.
+
+---
+
+[CandyTool](https://github.com/CandyManHype/CandyTool)  ·  [CandyTweak](https://github.com/CandyManHype/CandyTweaks)  ·  [CandyRacing](https://github.com/CandyManHype/CandyRacing)
